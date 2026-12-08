@@ -402,6 +402,7 @@ L["ru"] = dict(
 ORDER = ["en","ko","ja","zh","es","ar","fr","hi","ru"]
 
 SITE = "https://cosmic-constitution.org"
+REPO = "https://github.com/cosmicconstitution/cosmic-constitution"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # Additions made by the generator, not by the translation data.
@@ -547,7 +548,8 @@ def page(code):
 
   nav{{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;justify-content:flex-end;margin-bottom:3.5rem;font-size:.85rem;color:var(--ink-faint);font-family:"Source Serif 4","Noto Serif KR","Noto Serif JP","Noto Serif SC","Noto Naskh Arabic","Noto Serif Devanagari",serif}}
   nav a{{text-decoration:none}}
-  .mark{{margin-inline-end:auto;display:flex;align-items:center;color:var(--ink-soft)}}
+  .mark{{margin-inline-end:.6rem;display:flex;align-items:center;color:var(--ink-soft)}}
+  .repo{{margin-inline-end:auto;color:var(--ink-soft);text-decoration:underline;text-decoration-color:var(--ink-faint)}}
   .mark svg{{width:1.9rem;height:1.9rem;display:block}}
   nav a[aria-current="true"]{{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ink)}}
 
@@ -599,9 +601,10 @@ def page(code):
 <main>
   <nav aria-label="language">
     {MARK}
+    <a class="repo" href="{REPO}">GitHub</a>
 {nav}
   </nav>
-  <script>(function(n){{var a=[].slice.call(n.querySelectorAll("a"));for(var i=a.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}}a.forEach(function(x){{n.appendChild(x);}});}})(document.currentScript.previousElementSibling);</script>
+  <script>(function(n){{var a=[].slice.call(n.querySelectorAll("a[hreflang]"));for(var i=a.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}}a.forEach(function(x){{n.appendChild(x);}});}})(document.currentScript.previousElementSibling);</script>
 
 {article(code, d)}
 
