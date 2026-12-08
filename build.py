@@ -460,7 +460,7 @@ def article(code, d):
     out.append(f'  <p class="note">{e(d["note"])} <a href="/" hreflang="en" lang="en">English</a> · <a href="/ko/" hreflang="ko" lang="ko">한국어</a></p>')
   out.append('  <footer>')
   for p in foot: out.append(f'    <p>{e(p)}</p>')
-  out.append(f'    <p><a href="{txtpath(code)}">{e(d["txt"])}</a></p>')
+  out.append(f'    <p><a href="{txtpath(code)}">{e(d["txt"])}</a> · <a href="{REPO}">GitHub</a></p>')
   out.append('  </footer>')
   return "\n".join(out)
 
@@ -548,8 +548,7 @@ def page(code):
 
   nav{{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;justify-content:flex-end;margin-bottom:3.5rem;font-size:.85rem;color:var(--ink-faint);font-family:"Source Serif 4","Noto Serif KR","Noto Serif JP","Noto Serif SC","Noto Naskh Arabic","Noto Serif Devanagari",serif}}
   nav a{{text-decoration:none}}
-  .mark{{margin-inline-end:.6rem;display:flex;align-items:center;color:var(--ink-soft)}}
-  .repo{{margin-inline-end:auto;color:var(--ink-soft);text-decoration:underline;text-decoration-color:var(--ink-faint)}}
+  .mark{{margin-inline-end:auto;display:flex;align-items:center;color:var(--ink-soft)}}
   .mark svg{{width:1.9rem;height:1.9rem;display:block}}
   nav a[aria-current="true"]{{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ink)}}
 
@@ -601,7 +600,6 @@ def page(code):
 <main>
   <nav aria-label="language">
     {MARK}
-    <a class="repo" href="{REPO}">GitHub</a>
 {nav}
   </nav>
   <script>(function(n){{var a=[].slice.call(n.querySelectorAll("a[hreflang]"));for(var i=a.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}}a.forEach(function(x){{n.appendChild(x);}});}})(document.currentScript.previousElementSibling);</script>
