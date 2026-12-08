@@ -4,7 +4,7 @@ Anyone may read, amend, or copy this document.
 
 https://cosmic-constitution.org
 
-[English](constitution.en.txt) · [한국어](constitution.ko.txt) · [日本語](constitution.ja.txt) · [中文](constitution.zh.txt) · [Español](constitution.es.txt) · [العربية](constitution.ar.txt) · [Français](constitution.fr.txt) · [हिन्दी](constitution.hi.txt) · [Русский](constitution.ru.txt)
+[English](constitution.en.txt) · [한국어](constitution.ko.txt) · [日本語](constitution.ja.txt) · [中文](constitution.zh.txt) · [Español](constitution.es.txt) · [العربية](constitution.ar.txt) · [Français](constitution.fr.txt) · [हिन्दी](constitution.hi.txt) · [Русский](constitution.ru.txt) · [Português](constitution.pt.txt)
 
 ## Amending
 

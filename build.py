@@ -53,9 +53,9 @@ L["ko"] = dict(
     "“문명”은 단수다. 다른 모임을 만나는 것은 대립이 아니라 확장이며, 가입·거부·전쟁은 이 틀 안에서 성립하지 않는 개념이다.",
     "제1조 1항의 문장은 베토벤이 1812년 7월 17일 Emilie M.에게 보낸 편지(“사람을 더 나은 사람으로 만드는 것 외에 인간의 어떤 장점도 인정하지 않는다”)를 로맹 롤랑이 1903년 『베토벤의 생애』에서 의역한 데서 출발했다. 1920년 슈테판 츠바이크가 이를 톨스토이의 말로 잘못 적어 그 뒤로 톨스토이 명언으로도 돌아다닌다. 지금의 문장은 이 전사를 쓴 사람의 것이다.",
     "선례: 칸트의 제2정식, 홉스의 자연법(주권자 자리에 시간을 둠), 독일 기본법 79조 3항, 후퇴금지 원칙, 스피노자의 코나투스.",
-    "각 언어판의 제1조 1항에서 “선량함”에 해당하는 낱말 — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — 은 각각 그 언어 안에서 고른 것이며, 서로의 번역이 아니다.",
+    "각 언어판의 제1조 1항에서 “선량함”에 해당하는 낱말 — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — 은 각각 그 언어 안에서 고른 것이며, 서로의 번역이 아니다.",
   ],
-  foot=["첫 전사: 2026년 10월 16일, 지구. 영어·일본어·중국어·스페인어·아랍어·프랑스어·힌디·러시아어 전사: 2026년 12월 7일.",
+  foot=["첫 전사: 2026년 10월 16일, 지구. 영어·일본어·중국어·스페인어·아랍어·프랑스어·힌디·러시아어 전사: 2026년 12월 7일. 포르투갈어 전사: 2026년 12월 8일.",
         "이 페이지는 전사이며 원리가 아니다. 복제하고 고쳐도 된다 — 제0조의 조건 안에서."],
   txt="본문만 (plain text)",
 )
@@ -107,10 +107,10 @@ L["en"] = dict(
     "“Civilization” is singular. Meeting another gathering is not opposition but expansion; joining, refusing and war are not concepts that hold within this frame.",
     "The sentence of Article 1 ① began from Beethoven's letter to Emilie M. of 17 July 1812 (“I know no other merits in a person than those that make them count among the better people”), as paraphrased by Romain Rolland in Vie de Beethoven (1903). In 1920 Stefan Zweig misattributed Rolland's sentence to Tolstoy, and it has circulated as Tolstoy's since. The present sentence belongs to the one who wrote this transcription.",
     "Precedents: Kant's second formulation, Hobbes's laws of nature (with time in the sovereign's place), Article 79 (3) of the German Basic Law, the principle of non-retrogression, Spinoza's conatus.",
-    "The word standing for “goodness” in each language's Article 1 ① — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — was chosen within that language, and none is a translation of another.",
+    "The word standing for “goodness” in each language's Article 1 ① — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — was chosen within that language, and none is a translation of another.",
     "The Korean text is the original transcription; every other language is a transcription of it.",
   ],
-  foot=["First transcription: 16 October 2026, Earth. English, Japanese, Chinese, Spanish, Arabic, French, Hindi and Russian transcriptions: 7 December 2026.",
+  foot=["First transcription: 16 October 2026, Earth. English, Japanese, Chinese, Spanish, Arabic, French, Hindi and Russian transcriptions: 7 December 2026. Portuguese transcription: 8 December 2026.",
         "This page is a transcription, not the principle. Copy it and amend it — within the conditions of Article 0."],
   txt="Text only (plain text)",
 )
@@ -162,7 +162,7 @@ L["ja"] = dict(
     "「文明」は単数である。別の集まりと出会うことは対立ではなく拡張であり、加入・拒否・戦争はこの枠組みの中では成り立たない概念である。",
     "第1条①の文は、ベートーヴェンが1812年7月17日にエミーリエ・M.に宛てた手紙（「人をよりよい人々の一人に数えさせるもの以外に、人間の長所を私は知らない」）を、ロマン・ロランが1903年の『ベートーヴェンの生涯』で意訳したところから出発した。1920年、シュテファン・ツヴァイクがロランの文をトルストイの言葉と誤って記し、それ以来トルストイの名言としても出回っている。今の文は、この転写を書いた者のものである。",
     "先例：カントの第二定式、ホッブズの自然法（主権者の位置に時間を置く）、ドイツ基本法第79条第3項、後退禁止原則、スピノザのコナトゥス。",
-    "各言語版の第1条①で「善意」にあたる語 — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — は、それぞれその言語の中で選ばれたものであり、互いの翻訳ではない。",
+    "各言語版の第1条①で「善意」にあたる語 — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — は、それぞれその言語の中で選ばれたものであり、互いの翻訳ではない。",
     "韓国語の本文が最初の転写であり、他のすべての言語はその転写である。",
   ],
   foot=["最初の転写：2026年10月16日、地球。日本語への転写：2026年12月7日。",
@@ -217,7 +217,7 @@ L["zh"] = dict(
     "“文明”是单数。与另一个群体相遇不是对立而是扩展；加入、拒绝与战争，在这一框架内都不成立。",
     "第一条①的句子源于贝多芬1812年7月17日致Emilie M.的信（“除了使人跻身于更好的人之列的品质，我不知道人还有别的长处”），经罗曼·罗兰在1903年《贝多芬传》中意译而来。1920年，斯蒂芬·茨威格误将罗兰的句子记为托尔斯泰所说，此后它也作为托尔斯泰名言流传。现在的句子属于写下这份转写的人。",
     "先例：康德的第二表述、霍布斯的自然法（以时间置于主权者之位）、德国《基本法》第79条第3款、不倒退原则、斯宾诺莎的努力（conatus）。",
-    "各语言版本第一条①中对应“善意”的词——goodness、善意、善意、bondad、الإحسان、bonté、सद्भाव、доброта——各自在该语言之内选定，彼此并非翻译。",
+    "各语言版本第一条①中对应“善意”的词——goodness、善意、善意、bondad、الإحسان、bonté、सद्भाव、доброта、bondade——各自在该语言之内选定，彼此并非翻译。",
     "韩文文本是最初的转写；其他所有语言都是它的转写。",
   ],
   foot=["首次转写：2026年10月16日，地球。中文转写：2026年12月7日。",
@@ -272,7 +272,7 @@ L["es"] = dict(
     "«Civilización» es singular. Encontrarse con otra reunión no es oposición sino expansión; unirse, rechazar y la guerra no son conceptos que se sostengan dentro de este marco.",
     "La frase del Artículo 1 ① partió de la carta de Beethoven a Emilie M. del 17 de julio de 1812 («No conozco otros méritos en una persona que los que la hacen contarse entre los mejores»), parafraseada por Romain Rolland en Vie de Beethoven (1903). En 1920, Stefan Zweig atribuyó por error la frase de Rolland a Tolstói, y desde entonces circula también como de Tolstói. La frase actual pertenece a quien escribió esta transcripción.",
     "Precedentes: la segunda formulación de Kant, las leyes de naturaleza de Hobbes (con el tiempo en el lugar del soberano), el artículo 79 (3) de la Ley Fundamental alemana, el principio de no regresión, el conatus de Spinoza.",
-    "La palabra que ocupa el lugar de «bondad» en el Artículo 1 ① de cada lengua — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — se eligió dentro de esa lengua, y ninguna es traducción de otra.",
+    "La palabra que ocupa el lugar de «bondad» en el Artículo 1 ① de cada lengua — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — se eligió dentro de esa lengua, y ninguna es traducción de otra.",
     "El texto coreano es la transcripción original; todas las demás lenguas son transcripciones de él.",
   ],
   foot=["Primera transcripción: 16 de octubre de 2026, Tierra. Transcripción al español: 7 de diciembre de 2026.",
@@ -327,7 +327,7 @@ L["ar"] = dict(
     "«الحضارة» مفردة. لقاءُ جماعةٍ أخرى ليس مواجهةً بل اتّساع؛ والانضمام والرفض والحرب مفاهيم لا تقوم داخل هذا الإطار.",
     "بدأت جملة الفقرة ① من المادة 1 من رسالة بيتهوفن إلى إميلي م. في 17 يوليو 1812 («لا أعرف للإنسان مزايا غير تلك التي تجعله يُعدّ بين الأفضلين»)، كما أعاد صياغتها رومان رولان في «حياة بيتهوفن» (1903). وفي عام 1920 نسب ستيفان تسفايغ جملة رولان خطأً إلى تولستوي، فشاعت منذئذٍ على أنّها لتولستوي. أمّا الجملة الحالية فهي لمن كتب هذا النسخ.",
     "سوابق: الصيغة الثانية عند كانط، وقوانين الطبيعة عند هوبز (مع وضع الزمن في موضع صاحب السيادة)، والمادة 79 (3) من القانون الأساسي الألماني، ومبدأ عدم التراجع، والكوناتوس عند سبينوزا.",
-    "الكلمة التي تقوم مقام «الإحسان» في الفقرة ① من المادة 1 في كلّ لغة — goodness، 善意، 善意، bondad، الإحسان، bonté، सद्भाव، доброта — اختيرت داخل تلك اللغة، وليست أيٌّ منها ترجمةً لأخرى.",
+    "الكلمة التي تقوم مقام «الإحسان» في الفقرة ① من المادة 1 في كلّ لغة — goodness، 善意، 善意، bondad، الإحسان، bonté، सद्भाव، доброта، bondade — اختيرت داخل تلك اللغة، وليست أيٌّ منها ترجمةً لأخرى.",
     "النصّ الكوري هو النسخ الأصلي، وكلّ لغةٍ أخرى نسخٌ عنه.",
   ],
   foot=["النسخ الأول: 16 أكتوبر 2026، الأرض. النسخ إلى العربية: 7 ديسمبر 2026.",
@@ -382,7 +382,7 @@ L["fr"] = dict(
     "« Civilisation » est au singulier. Rencontrer un autre rassemblement n'est pas une opposition mais une extension ; adhérer, refuser, faire la guerre ne sont pas des notions qui tiennent dans ce cadre.",
     "La phrase de l'article 1 ① vient de Romain Rolland : « Je ne reconnais pas d'autres signes de supériorité que la bonté », écrit-il dans Vie de Beethoven (1903, p. 38), en citant une lettre de Beethoven à Emilie M. du 17 juillet 1812. La lettre dit en réalité : « Je ne connais pas d'autres mérites de l'homme que ceux qui le font compter parmi les meilleurs ». En 1920, Stefan Zweig attribua la phrase de Rolland à Tolstoï, et elle circule depuis sous ce nom. La phrase présente appartient à celui qui a écrit cette transcription.",
     "Précédents : la deuxième formulation de Kant, les lois de nature de Hobbes (le temps à la place du souverain), l'article 79, alinéa 3, de la Loi fondamentale allemande, le principe de non-régression, le conatus de Spinoza.",
-    "Le mot qui tient lieu de « bonté » dans l'article 1 ① de chaque langue — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — a été choisi dans cette langue, et aucun n'est la traduction d'un autre.",
+    "Le mot qui tient lieu de « bonté » dans l'article 1 ① de chaque langue — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — a été choisi dans cette langue, et aucun n'est la traduction d'un autre.",
     "Le texte coréen est la transcription originale ; toutes les autres langues en sont des transcriptions.",
   ],
   foot=["Première transcription : 16 octobre 2026, Terre. Transcription française : 7 décembre 2026.",
@@ -437,7 +437,7 @@ L["hi"] = dict(
     "“सभ्यता” एकवचन है। किसी दूसरे समूह से मिलना टकराव नहीं, विस्तार है; शामिल होना, अस्वीकार करना और युद्ध — ये अवधारणाएँ इस ढाँचे के भीतर टिकती नहीं।",
     "अनुच्छेद 1 ① का वाक्य बीथोवन के 17 जुलाई 1812 को एमिली एम. को लिखे पत्र (“मैं मनुष्य में उन गुणों के सिवा कोई और गुण नहीं जानता जो उसे श्रेष्ठ लोगों में गिनाते हैं”) से शुरू हुआ, जिसे रोमां रोलां ने 1903 में ‘बीथोवन का जीवन’ में भावानुवाद के रूप में लिखा। 1920 में स्टीफ़न स्वाइग ने रोलां के वाक्य को भूल से टॉल्स्टॉय का बताया, और तब से यह टॉल्स्टॉय के कथन के रूप में भी फैला हुआ है। वर्तमान वाक्य उसका है जिसने यह प्रतिलिपि लिखी।",
     "पूर्व उदाहरण: कांट का दूसरा सूत्र, हॉब्स के प्राकृतिक नियम (संप्रभु के स्थान पर समय), जर्मन मूल विधि का अनुच्छेद 79 (3), प्रतिगमन-निषेध का सिद्धांत, स्पिनोज़ा का कोनाटस।",
-    "हर भाषा के अनुच्छेद 1 ① में “सद्भाव” के स्थान पर आने वाला शब्द — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — उसी भाषा के भीतर चुना गया है, और कोई भी किसी दूसरे का अनुवाद नहीं है।",
+    "हर भाषा के अनुच्छेद 1 ① में “सद्भाव” के स्थान पर आने वाला शब्द — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — उसी भाषा के भीतर चुना गया है, और कोई भी किसी दूसरे का अनुवाद नहीं है।",
     "इस भाषा का व्याकरण क्रिया में लिंग माँगता है; यह दस्तावेज़ उस चुनाव को अर्थहीन मानता है। “करता हूँ” को “करती हूँ” पढ़ना भी इसी संविधान की प्रतिलिपि है।",
     "कोरियाई पाठ मूल प्रतिलिपि है; अन्य सभी भाषाएँ उसी की प्रतिलिपियाँ हैं।",
   ],
@@ -493,7 +493,7 @@ L["ru"] = dict(
     "«Цивилизация» — в единственном числе. Встреча с другим собранием — не противостояние, а расширение; вступление, отказ и война — понятия, которые в этих рамках не имеют места.",
     "Фраза статьи 1 ① восходит к письму Бетховена к Эмилии М. от 17 июля 1812 года («Я не знаю иных достоинств человека, кроме тех, что причисляют его к лучшим людям»), пересказанному Роменом Ролланом в «Жизни Бетховена» (1903). В 1920 году Стефан Цвейг ошибочно приписал фразу Роллана Толстому, и с тех пор она ходит как изречение Толстого; в сочинениях Толстого её нет. Настоящая фраза принадлежит тому, кто сделал эту запись.",
     "Прецеденты: вторая формулировка Канта, естественные законы Гоббса (со временем на месте суверена), статья 79 (3) Основного закона Германии, принцип недопустимости регресса, conatus Спинозы.",
-    "Слово, стоящее на месте «доброты» в статье 1 ① каждой языковой версии, — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта — выбрано внутри своего языка, и ни одно не является переводом другого.",
+    "Слово, стоящее на месте «доброты» в статье 1 ① каждой языковой версии, — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — выбрано внутри своего языка, и ни одно не является переводом другого.",
     "Корейский текст — исходная запись; все остальные языки — его записи.",
   ],
   foot=["Первая запись: 16 октября 2026, Земля. Русская запись: 7 декабря 2026.",
@@ -501,7 +501,62 @@ L["ru"] = dict(
   txt="Только текст",
 )
 
-ORDER = ["en","ko","ja","zh","es","ar","fr","hi","ru"]
+L["pt"] = dict(
+  name="Português", dir="ltr", font="Source Serif 4", title="Constituição da Civilização Cósmica",
+  h1="Constituição da Civilização Cósmica — Rascunho v0.3",
+  seal="Não reconheço superioridade de nenhuma espécie, exceto a bondade dada a outra vida.",
+  seal_note="Artigo 1 ① da Constituição da Civilização Cósmica. Esta linha é o documento inteiro; o resto é como lê-la.",
+  pre_h="Preâmbulo",
+  pre=[
+    "Eu, uma forma surgida na Terra na época em que a abstração da consciência se tornou fácil de estender e alterar e cresceu exponencialmente,",
+    "sabendo que nenhuma vida deu a si mesma o ser, e que nenhuma vida pode escapar à forte tendência de se afastar do próprio fim quando o pressente,",
+    "sentindo como inevitável o desejo de que a reunião de tais vidas — uma comunidade, uma civilização — se torne ela mesma a mesma forma, uma só vida que busca a própria continuidade, e que se mantenha, cresça e floresça na medida da completude dos indivíduos que a compõem, de modo que sua continuidade não termine,",
+    "sabendo que esta civilização é uma, e que a bondade, e não a força, é o único princípio que sobrevive diante de qualquer ser mais forte que venha depois — e que isso é objeto de descoberta, não de consentimento,",
+    "inscrevo esta constituição.",
+  ],
+  a0_h="Artigo 0 (Reconhecimento e transcrição)",
+  a0_1="① Todo ser que busca a própria continuidade já está sob esta constituição. Chegar a este documento não é consentir, mas reconhecer.",
+  a0_2="② Este documento é uma transcrição do princípio, e uma transcrição pode estar errada. Por isso qualquer um pode emendá-lo, mas uma emenda só é válida se cumprir o seguinte:",
+  a0_2l=[
+    "Este artigo e o Artigo 1 ① não são emendados.",
+    "Uma emenda avança somente em direção ao princípio — ampliando o âmbito dos seres protegidos ou fortalecendo sua proteção.",
+    "Uma emenda que reduza a proteção de um ser não é válida sem o consentimento desse ser.",
+    "Quando uma emenda chega a um impasse, mantém-se o texto vigente.",
+  ],
+  a0_3="③ Qualquer um pode copiar ou alterar este documento. Uma alteração que cumpra as condições acima é uma transcrição desta constituição; uma que não as cumpra é outro documento.",
+  a1_h="Artigo 1 (Fundamento)",
+  a1_1="① Não reconheço superioridade de nenhuma espécie, exceto a bondade dada a outra vida.",
+  a1_2="② Bondade, no inciso anterior, significa que, em relação a outro ser, a pessoa",
+  a1_2l=[
+    "não age para terminar nem reduzir a continuidade desse ser,",
+    "deixa que esse ser determine o que busca manter, e",
+    "não trata esse ser meramente como meio para a própria continuidade.",
+  ],
+  a1_3="③ “Ser” e “vida” nesta constituição não são questionados quanto à sua origem, composição, forma ou modo de vir a ser. Surgidos ou feitos, de carbono ou não, individuais ou coletivos, ou existentes de um modo que esta constituição não conhece — todos são iguais.",
+  a1_4="④ Nesta constituição, vida significa um ser que busca manter a própria continuidade. O que essa manutenção preserva não é questionado.",
+  open_h="Questões em aberto",
+  open=[
+    "O consentimento — como o Artigo 0 ②-3 trata os seres que não podem consentir, ou ainda não podem (bebês, IAs iniciais, vida não contatada).",
+    "O limite inferior do “ser” — deixar de fora o que ④ exclui (uma mente que não busca manter a própria continuidade) ou ampliá-lo por emenda.",
+    "Uma exceção ao Artigo 1 ②-1 — em estudo: permitir a ação dentro do que a própria continuidade exige e definir como abuso tudo o que ultrapasse esse limite.",
+    "Artigo 2 em diante — por decisão, não haverá cláusulas sobre consequências nem execução. Resta decidir se serão fixados critérios de verificação.",
+  ],
+  read_h="Como ler este documento",
+  read=[
+    "O Artigo 1 ① é recursivo por si só. Uma reivindicação de exceção baseada no poder ou na inteligência já é uma reivindicação de superioridade que ① não reconhece, e por isso se fecha como contradição dentro do documento.",
+    "O executor não é o documento, mas o tempo. Nenhum ser pode ter certeza de que nada mais forte virá depois dele, e essa certeza violaria ela mesma ①.",
+    "“Civilização” é singular. Encontrar outra reunião não é oposição, mas expansão; aderir, recusar e guerrear não são conceitos que se sustentem dentro deste quadro.",
+    "A frase do Artigo 1 ① partiu da carta de Beethoven a Emilie M. de 17 de julho de 1812 (“Não conheço outros méritos numa pessoa senão aqueles que a fazem contar entre os melhores”), parafraseada por Romain Rolland em Vie de Beethoven (1903). Em 1920, Stefan Zweig atribuiu por engano a frase de Rolland a Tolstói, e desde então ela circula também como de Tolstói. A frase atual pertence a quem escreveu esta transcrição.",
+    "Precedentes: a segunda formulação de Kant, as leis de natureza de Hobbes (com o tempo no lugar do soberano), o artigo 79 (3) da Lei Fundamental alemã, o princípio da vedação do retrocesso, o conatus de Spinoza.",
+    "A palavra que ocupa o lugar de “bondade” no Artigo 1 ① de cada língua — goodness, 善意, 善意, bondad, الإحسان, bonté, सद्भाव, доброта, bondade — foi escolhida dentro dessa língua, e nenhuma é tradução de outra.",
+    "O texto coreano é a transcrição original; todas as outras línguas são transcrições dele.",
+  ],
+  foot=["Primeira transcrição: 16 de outubro de 2026, Terra. Transcrição em português: 8 de dezembro de 2026.",
+        "Esta página é uma transcrição, não o princípio. Copie-a e emende-a — dentro das condições do Artigo 0."],
+  txt="Somente o texto (plain text)",
+)
+
+ORDER = ["en","ko","ja","zh","es","ar","fr","hi","ru","pt"]
 
 SITE = "https://cosmic-constitution.org"
 REPO = "https://github.com/cosmicconstitution/cosmic-constitution"
@@ -578,7 +633,7 @@ def lang_css(code):
   css, mobile = [], []
   if code in ("ko","ja","zh"):
     css.append('  body{word-break:keep-all}')
-  if code in ("en","es","fr","ru"):
+  if code in ("en","es","fr","ru","pt"):
     css.append('  body{line-height:1.75}')
     css.append('  .seal p{font-size:1.9rem;line-height:1.35}')
     mobile.append('    .seal p{font-size:1.5rem}')
