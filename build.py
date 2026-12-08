@@ -601,6 +601,7 @@ def page(code):
     {MARK}
 {nav}
   </nav>
+  <script>(function(n){{var a=[].slice.call(n.querySelectorAll("a"));for(var i=a.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}}a.forEach(function(x){{n.appendChild(x);}});}})(document.currentScript.previousElementSibling);</script>
 
 {article(code, d)}
 
